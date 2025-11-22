@@ -1,0 +1,52 @@
+[
+  {
+    "id": "job_001",
+    "title": "Junior Frontend Developer",
+    "description": "<p>We are looking for an intern to build high-quality web applications. You will work with HTML, CSS, and JavaScript.</p>",
+    "datePosted": "2025-02-01",
+    "validThrough": "2025-03-01",
+    "employmentType": "FULL_TIME",
+    "hiringOrganization": {
+      "name": "Hawk Aerospace Private Limited",
+      "sameAs": "https://hawkaerospace.eu/",
+      "logo": "https://companieslogo.com/img/orig/BHARTIARTL.NS_BIG-b14bd7aa.png?t=1720244491"
+    },
+    "jobLocation": {
+      "streetAddress": "123 Innovation Drive",
+      "addressLocality": "Pune",
+      "addressRegion": "MH",
+      "postalCode": "411057",
+      "addressCountry": "IN"
+    },
+    "baseSalary": {
+      "currency": "INR",
+      "value": 450000,
+      "unitText": "YEAR"
+    }
+  },
+  {
+    "id": "job_002",
+    "title": "Backend Engineer",
+    "description": "<p>We need a strong backend developer comfortable with Node.js and database management.</p>",
+    "datePosted": "2025-02-05",
+    "validThrough": "2025-03-05",
+    "employmentType": "FULL_TIME",
+    "hiringOrganization": {
+      "name": "Hawk Aerospace Private Limited",
+      "sameAs": "https://hawkaerospace.eu/",
+      "logo": "https://companieslogo.com/img/orig/BHARTIARTL.NS_BIG-b14bd7aa.png?t=1720244491"
+    },
+    "jobLocation": {
+      "streetAddress": "123 Innovation Drive",
+      "addressLocality": "Pune",
+      "addressRegion": "MH",
+      "postalCode": "411057",
+      "addressCountry": "IN"
+    },
+    "baseSalary": {
+      "currency": "INR",
+      "value": 800000,
+      "unitText": "YEAR"
+    }
+  }
+]
